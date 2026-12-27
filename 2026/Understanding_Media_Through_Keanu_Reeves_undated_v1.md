@@ -2,7 +2,7 @@
 ## (Or “Understanding Media Through Keanu Reeves”)
 
 **Nat Osit**  
-Original date: Undated, college-era  
+Original date: Circa 2006 (college-era; approximate)  
 Archive publication: September 1, 2026  
 Version 1  
 **Status:** Historical writing sample
